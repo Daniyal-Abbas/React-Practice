@@ -1,0 +1,13 @@
+name: Hello World
+
+# Triggers the workflow on any push to the repository
+on: [push]
+
+jobs:
+  greet:
+    # Specifies the virtual machine environment
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Hello World
+        run: echo "Hello, World!"
